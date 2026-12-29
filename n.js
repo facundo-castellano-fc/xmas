@@ -17,7 +17,7 @@
     if(!env||s===null){ if(li) li.remove(); return; }
     var ok=s>=META, pct=Math.min(100,s/META*100).toFixed(2)+'%';
     var html=ok
-      ? '<p class="acho-envio__txt">🎉 ¡Te llevás un <span class="acho-envio__n">snack de regalo sorpresa</span>!</p>'
+      ? '<p class="acho-envio__txt">🎀 ¡Te llevás un <span class="acho-envio__n">snack de regalo sorpresa</span>!</p>'
       : '<p class="acho-envio__txt">🎀 Te faltan <span class="acho-envio__n">'+fmt(META-s)+'</span> para llevarte un <span class="acho-envio__n">snack de regalo sorpresa</span></p>';
     html+='<div class="acho-envio__bar"><div class="acho-envio__fill" style="width:'+pct+'"></div></div>';
     if(!li){ li=document.createElement('li'); }
